@@ -20,8 +20,8 @@ import { toast } from "sonner";
 const DONATE_METHODS = [
     {
         id: "donate",
-        name: "Donate Link",
-        link: "https://abc.paypal.com/demo",   // TODO: replace with real donate link
+        name: "Buy Me a Coffee",
+        link: "https://buymeacoffee.com/totaltool",
         color: "text-orange-500",
         bgColor: "bg-orange-500/10",
         borderColor: "border-orange-500/30",
