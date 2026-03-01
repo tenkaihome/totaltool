@@ -15,17 +15,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "MyLittleTool - Useful Tools For You",
-    template: "%s | MyLittleTool",
+    default: "TotalTool - Useful Tools For You",
+    template: "%s | TotalTool",
   },
   description: "The most convenient toolkit for downloading YouTube and TikTok videos/audio",
   keywords: ["tools", "youtube", "tiktok", "downloader"],
-  icons: {
-    icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/icon.png",
-  },
 };
 
 export default function RootLayout({
@@ -34,7 +28,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className="light">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen bg-background`}
       >

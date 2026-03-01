@@ -24,7 +24,9 @@ const nextConfig: NextConfig = {
   },
   experimental: {
     // serverActions: true, // Enabled by default in Next 14+
-  }
+  },
+  // Next.js 16+ dùng Turbopack mặc định; cần khai báo để không báo lỗi conflict với webpack config
+  turbopack: {},
 };
 
 export default nextConfig;

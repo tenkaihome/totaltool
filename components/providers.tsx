@@ -14,7 +14,7 @@ export function Providers({ children }: ProvidersProps) {
                 position="top-center"
                 richColors
                 closeButton
-                theme="dark"
+                theme="light"
             />
         </>
     );

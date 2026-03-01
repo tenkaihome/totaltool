@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { QRCodeSVG } from "qrcode.react";
-import { Heart, QrCode, ExternalLink, Copy, Check } from "lucide-react";
+import { Coffee, QrCode, ExternalLink, Copy, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
     Dialog,
@@ -22,9 +22,9 @@ const DONATE_METHODS = [
         id: "donate",
         name: "Donate Link",
         link: "https://abc.paypal.com/demo",   // TODO: replace with real donate link
-        color: "text-pink-500",
-        bgColor: "bg-pink-500/10",
-        borderColor: "border-pink-500/30",
+        color: "text-orange-500",
+        bgColor: "bg-orange-500/10",
+        borderColor: "border-orange-500/30",
     },
 ];
 
@@ -88,7 +88,7 @@ function QrPopup({
                     <Button
                         asChild
                         size="sm"
-                        className={`flex-1 gap-2 bg-gradient-to-r from-primary to-pink-600 border-0 text-white`}
+                        className={`flex-1 gap-2 bg-gradient-to-r from-yellow-500 to-orange-500 border-0 text-white hover:from-yellow-400 hover:to-orange-600`}
                     >
                         <a href={method.link} target="_blank" rel="noopener noreferrer">
                             <ExternalLink className="h-4 w-4" />
@@ -117,7 +117,7 @@ export function DonateModal({
                 <DialogContent className="sm:max-w-md">
                     <DialogHeader className="items-center text-center">
                         <DialogTitle className="flex items-center gap-2 text-xl">
-                            <Heart className="h-6 w-6 text-pink-500 fill-pink-500" />
+                            <Coffee className="h-6 w-6 text-orange-500" />
                             Buy Me a Coffee ☕
                         </DialogTitle>
                         <DialogDescription className="text-center">
@@ -161,7 +161,7 @@ export function DonateModal({
                                     <Button
                                         asChild
                                         size="sm"
-                                        className="gap-1.5 text-xs h-8 bg-gradient-to-r from-primary to-pink-600 border-0 text-white"
+                                        className="gap-1.5 text-xs h-8 bg-gradient-to-r from-yellow-500 to-orange-500 border-0 text-white hover:from-yellow-400 hover:to-orange-600"
                                     >
                                         <a href={method.link} target="_blank" rel="noopener noreferrer">
                                             <ExternalLink className="h-3.5 w-3.5" />

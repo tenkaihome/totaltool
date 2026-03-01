@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Heart, Github, Twitter, Instagram, Coffee } from "lucide-react";
+import { Heart, Github, Twitter, Instagram, Coffee, Wrench } from "lucide-react";
 
 export function SiteFooter() {
     return (
@@ -8,10 +8,10 @@ export function SiteFooter() {
                 <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
                     <div className="md:col-span-2 space-y-4">
                         <Link href="/" className="flex items-center gap-2 font-bold text-xl">
-                            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10">
-                                <Coffee className="h-4 w-4 text-primary" />
+                            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-yellow-500 shadow-lg shadow-yellow-500/20">
+                                <Wrench className="h-4 w-4 text-white" />
                             </div>
-                            <span>Personal Tools</span>
+                            <span>TotalTool</span>
                         </Link>
                         <p className="text-sm text-muted-foreground max-w-sm leading-relaxed">
                             A collection of completely free and useful little tools. Don't forget to buy me a coffee if you find it helpful!
@@ -39,7 +39,7 @@ export function SiteFooter() {
 
                 <div className="flex flex-col md:flex-row items-center justify-between gap-4 mt-8 pt-8 border-t border-border/40">
                     <p className="text-xs text-muted-foreground">
-                        © {new Date().getFullYear()} Personal Tools. Built with ❤️ in US.
+                        © {new Date().getFullYear()} TotalTool. Built with ❤️ in US.
                     </p>
                     <div className="flex items-center gap-4">
                         <Link href="#" className="p-2 rounded-full hover:bg-muted text-muted-foreground hover:text-foreground transition-colors">

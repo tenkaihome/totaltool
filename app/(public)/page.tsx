@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Youtube, Music, Heart, Coffee, ExternalLink, Facebook } from "lucide-react";
+import { Music, Heart, Coffee, ExternalLink, Facebook, Wrench, Zap } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { DonateInlineCard } from "@/components/donate-modal";
 
@@ -16,28 +16,28 @@ export default function HomePage() {
             {/* Hero Section */}
             <section className="flex flex-col items-center justify-center text-center py-20 px-4 space-y-6">
                 <div className="relative group">
-                    <div className="absolute -inset-1 bg-gradient-to-r from-primary to-pink-600 rounded-full blur opacity-40 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                    <div className="absolute -inset-1 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full blur opacity-40 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
                     <div className="relative h-24 w-24 sm:h-32 sm:w-32 rounded-full overflow-hidden border-4 border-background bg-muted flex items-center justify-center">
-                        <Heart className="h-12 w-12 text-primary" />
+                        <Wrench className="h-12 w-12 text-yellow-500" />
                     </div>
                 </div>
                 <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight">
-                    Hello! I make <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-600">Little Tools</span>
+                    Welcome to <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-500 to-orange-600">TotalTool</span>
                 </h1>
                 <p className="max-w-[600px] text-lg sm:text-xl text-muted-foreground">
                     I created this website to provide free, useful tools for everyone.
                     If you find it helpful, please consider buying me a coffee! ❤️
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                    <Button asChild size="lg" className="rounded-full shadow-lg shadow-primary/25 bg-gradient-to-r from-primary to-pink-600 border-0">
+                    <Button asChild size="lg" className="rounded-full shadow-lg shadow-yellow-500/25 bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-400 hover:to-orange-600 border-0 text-white">
                         <Link href="#donate">
-                            <Heart className="mr-2 h-5 w-5 fill-white/20" />
+                            <Coffee className="mr-2 h-5 w-5 fill-white/20" />
                             Donate to Me
                         </Link>
                     </Button>
-                    <Button asChild size="lg" variant="outline" className="rounded-full bg-background/50 backdrop-blur-sm border-border">
+                    <Button asChild size="lg" variant="outline" className="rounded-full bg-background/50 backdrop-blur-sm border-border hover:bg-yellow-50 transition-colors">
                         <Link href="#tools">
-                            <Coffee className="mr-2 h-5 w-5" />
+                            <Zap className="mr-2 h-5 w-5 text-yellow-500" />
                             Explore Tools
                         </Link>
                     </Button>
@@ -47,7 +47,7 @@ export default function HomePage() {
             {/* Tools Section */}
             <section id="tools" className="flex flex-col items-center py-10">
                 <h2 className="text-3xl font-bold mb-8 flex items-center gap-2">
-                    <Coffee className="h-8 w-8 text-primary" />
+                    <Zap className="h-8 w-8 text-yellow-500" />
                     My Tools
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
@@ -108,12 +108,12 @@ export default function HomePage() {
 
             {/* Donation Section */}
             <section id="donate" className="flex flex-col items-center py-10 pb-20">
-                <div className="w-full max-w-2xl bg-gradient-to-br from-primary/10 to-pink-600/10 rounded-3xl p-8 sm:p-12 border border-primary/20 text-center relative overflow-hidden">
+                <div className="w-full max-w-2xl bg-gradient-to-br from-yellow-500/10 to-orange-600/10 rounded-3xl p-8 sm:p-12 border border-yellow-500/20 text-center relative overflow-hidden shadow-xl shadow-yellow-500/5">
                     <div className="absolute top-0 right-0 -trate-y-1/4 translate-x-1/4">
-                        <Heart className="w-64 h-64 text-primary/5 rotate-12" />
+                        <Coffee className="w-64 h-64 text-yellow-500/10 rotate-12" />
                     </div>
                     <h2 className="text-3xl font-bold mb-4 relative z-10 flex items-center justify-center gap-2">
-                        <Heart className="h-8 w-8 text-pink-500 fill-pink-500" />
+                        <Coffee className="h-8 w-8 text-orange-500" />
                         Buy Me a Coffee
                     </h2>
                     <p className="text-muted-foreground mb-8 relative z-10">

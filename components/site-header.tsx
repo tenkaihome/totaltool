@@ -15,9 +15,10 @@ import {
     Search,
     Menu,
     Heart,
-    Youtube,
     Music,
     Facebook,
+    Wrench,
+    Coffee,
 } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
@@ -37,25 +38,15 @@ export function SiteHeader() {
                     {/* Logo & Desktop Nav */}
                     <div className="flex items-center gap-8">
                         <Link href="/" className="flex items-center gap-2 font-bold text-xl group">
-                            <div className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-pink-600 shadow-lg shadow-primary/20 transition-transform group-hover:scale-110">
-                                <Heart className="h-5 w-5 text-white fill-white/20" />
+                            <div className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-yellow-500 shadow-lg shadow-yellow-500/20 transition-transform group-hover:scale-110">
+                                <Wrench className="h-5 w-5 text-white fill-white/20" />
                             </div>
-                            <span className="hidden sm:inline-block bg-gradient-to-r from-foreground to-muted-foreground bg-clip-text text-transparent transition-colors group-hover:from-primary group-hover:to-pink-600">
-                                MyLittleTool
+                            <span className="hidden sm:inline-block bg-gradient-to-r from-foreground to-muted-foreground bg-clip-text text-transparent transition-colors group-hover:from-yellow-400 group-hover:to-yellow-600">
+                                TotalTool
                             </span>
                         </Link>
 
                         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
-                            {/* <Link
-                                href="/youtube"
-                                className={cn(
-                                    "flex items-center gap-2 transition-colors hover:text-primary",
-                                    pathname === "/youtube" ? "text-primary" : "text-muted-foreground"
-                                )}
-                            >
-                                <Youtube className="h-4 w-4" />
-                                Tool for Youtube
-                            </Link> */}
                             <Link
                                 href="/tiktok"
                                 className={cn(
@@ -99,9 +90,9 @@ export function SiteHeader() {
                     <div className="flex items-center gap-3">
                         <Button
                             onClick={() => setIsDonateOpen(true)}
-                            className="hidden sm:inline-flex shadow-lg shadow-primary/25 hover:shadow-primary/40 transition-all bg-gradient-to-r from-primary to-pink-600 border-0"
+                            className="hidden sm:inline-flex shadow-lg shadow-yellow-500/25 hover:shadow-yellow-500/40 transition-all bg-gradient-to-r from-yellow-500 to-orange-500 border-0 text-white"
                         >
-                            <Heart className="mr-1.5 h-4 w-4 fill-white/30" />
+                            <Coffee className="mr-1.5 h-4 w-4 fill-white/30" />
                             Donate
                         </Button>
                         <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
@@ -113,10 +104,10 @@ export function SiteHeader() {
                             <SheetContent side="left" className="w-[300px] sm:w-[400px] pr-0">
                                 <SheetHeader className="px-4 text-left">
                                     <SheetTitle className="flex items-center gap-2">
-                                        <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
-                                            <Heart className="h-4 w-4 text-white" />
+                                        <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-yellow-500">
+                                            <Wrench className="h-4 w-4 text-white" />
                                         </div>
-                                        MyLittleTool
+                                        TotalTool
                                     </SheetTitle>
                                 </SheetHeader>
                                 <nav className="flex flex-col gap-2 mt-8 px-2">
@@ -128,14 +119,7 @@ export function SiteHeader() {
                                         <Heart className="h-4 w-4" />
                                         Home
                                     </Link>
-                                    {/* <Link
-                                        href="/youtube"
-                                        onClick={() => setMobileOpen(false)}
-                                        className="flex items-center gap-2 px-4 py-3 text-sm font-medium rounded-md hover:bg-muted transition-colors"
-                                    >
-                                        <Youtube className="h-4 w-4" />
-                                        Tool for Youtube
-                                    </Link> */}
+
                                     <Link
                                         href="/tiktok"
                                         onClick={() => setMobileOpen(false)}
@@ -156,9 +140,9 @@ export function SiteHeader() {
                                     <div className="px-4">
                                         <Button
                                             onClick={() => { setMobileOpen(false); setIsDonateOpen(true); }}
-                                            className="w-full justify-center shadow-lg shadow-primary/25 hover:shadow-primary/40 transition-all bg-gradient-to-r from-primary to-pink-600 border-0"
+                                            className="w-full justify-center shadow-lg shadow-yellow-500/25 hover:shadow-yellow-500/40 transition-all bg-gradient-to-r from-yellow-500 to-orange-500 border-0 text-white"
                                         >
-                                            <Heart className="mr-1.5 h-4 w-4 fill-white/30" />
+                                            <Coffee className="mr-1.5 h-4 w-4 fill-white/30" />
                                             Donate
                                         </Button>
                                     </div>
